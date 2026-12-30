@@ -21,4 +21,4 @@ To model and assemble a Geneva mechanism using CATIA 3DEXPERIENCE Assembly Desig
 ## **Result**
 
 Thus, the Geneva mechanism was successfully modelled and assembled using CATIA 3DEXPERIENCE.
-![Uploading image.png…]()
+<img width="1600" height="994" alt="06a9e8e3-9904-4da3-ad48-c8605cd92579" src="https://github.com/user-attachments/assets/f4f296c5-35e9-429c-9771-2b2031bd8889" />
